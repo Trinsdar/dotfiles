@@ -17,20 +17,18 @@ hl.bind(mainMod .. " + X", hl.dsp.exec_cmd("dms ipc call powermenu toggle"))
 hl.bind(mainMod .. " + ALT + L", hl.dsp.exec_cmd("dms ipc call lock lock"))
 
 -- Audio Controls
-hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd("dms ipc call audio increment 3", { locked = true, repeating = true }))
-hl.bind("XF86AudioLowerVolume", hl.dsp.exec_cmd("dms ipc call audio decrement 3", { locked = true, repeating = true }))
-hl.bind("XF86AudioMute", hl.dsp.exec_cmd("dms ipc call audio mute", { locked = true }))
-hl.bind("XF86AudioMicMute", hl.dsp.exec_cmd("dms ipc call audio micmute", { locked = true }))
-hl.bind("XF86AudioPause", hl.dsp.exec_cmd("dms ipc call mpris playPause", { locked = true }))
-hl.bind("XF86AudioPlay", hl.dsp.exec_cmd("dms ipc call mpris playPause", { locked = true }))
-hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("dms ipc call mpris previous", { locked = true }))
-hl.bind("XF86AudioNext", hl.dsp.exec_cmd("dms ipc call mpris next", { locked = true }))
--- bindel = CTRL, XF86AudioRaiseVolume, exec, dms ipc call mpris increment 3
--- bindel = CTRL, XF86AudioLowerVolume, exec, dms ipc call mpris decrement 3
+hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd("dms ipc call audio increment 5"))
+hl.bind("XF86AudioLowerVolume", hl.dsp.exec_cmd("dms ipc call audio decrement 5"))
+hl.bind("XF86AudioMute", hl.dsp.exec_cmd("dms ipc call audio mute"))
+hl.bind("XF86AudioMicMute", hl.dsp.exec_cmd("dms ipc call mic mute"))
+hl.bind("XF86AudioPause", hl.dsp.exec_cmd("dms ipc call mpris playPause"))
+hl.bind("XF86AudioPlay", hl.dsp.exec_cmd("dms ipc call mpris playPause"))
+hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("dms ipc call mpris previous"))
+hl.bind("XF86AudioNext", hl.dsp.exec_cmd("dms ipc call mpris next"))
 
 -- Brightness Controls
-hl.bind("XF86MonBrightnessUp", hl.dsp.exec_cmd("dms ipc call spotlight toggle", { locked = true, repeating = true }))
-hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd("dms ipc call spotlight toggle", { locked = true, repeating = true }))
+hl.bind("XF86MonBrightnessUp", hl.dsp.exec_cmd("dms ipc call brightness increment 5"))
+hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd("dms ipc call brightness decrement 5"))
 
 -- Window Management
 hl.bind(mainMod .. " + Q", hl.dsp.window.close())
